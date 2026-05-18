@@ -65,3 +65,8 @@ const observarBolhas = new IntersectionObserver((entradas) => {
 });
 
 bolhas.forEach((bolha) => observarBolhas.observe(bolha));
+
+
+function toggleEndereco(card) {
+  card.classList.toggle('ativo');
+}

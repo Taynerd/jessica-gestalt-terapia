@@ -11,12 +11,9 @@ body {
   font-family: Arial, sans-serif;
   line-height: 1.6;
   color: var(--cinza-texto);
-  background: linear-gradient(
-  to bottom,
-  rgba(61, 36, 99, 0.5),
-  rgba(61, 36, 99, 0.6),
-  rgba(255,255,255,0.95)
-);
+    background: rgb(169, 154, 223);
+
+
   
 }
 
@@ -50,6 +47,10 @@ h2::after {
   background: var(--roxo-suave);
 }
 
+.autoridade{
+    background: rgba(136, 116, 208, 0.64);
+
+}
 .criancas {
   background: var(--roxo-suave);
   overflow: hidden;
@@ -201,7 +202,191 @@ h2::after {
   box-shadow: 0 8px 22px rgba(94, 58, 140, 0.12);
   font-size: 0.95rem;
 }
+ /*ANP*/
 
+ .neuro {
+  background: var(--roxo-suave);
+
+
+  padding: 90px 0;
+}
+
+.neuro-content {
+  text-align: center;
+}
+
+.neuro-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px 18px;
+
+  border-radius: 999px;
+
+  background: rgba(94, 58, 140, 0.08);
+
+  color: var(--roxo-principal);
+
+  font-size: 0.9rem;
+  font-weight: 600;
+
+  margin-bottom: 25px;
+}
+
+.neuro h1 {
+  max-width: 850px;
+
+  margin: auto auto 28px;
+
+  font-size: 2.3rem;
+  line-height: 1.3;
+}
+
+.neuro-texto {
+  max-width: 760px;
+
+  margin: 18px auto;
+
+  line-height: 1.8;
+
+  color: var(--cinza-texto);
+}
+
+.neuro-tags {
+  margin-top: 45px;
+
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.neuro-tag {
+  padding: 12px 18px;
+
+  background: white;
+
+  border-radius: 999px;
+
+  color: var(--roxo-escuro);
+
+  box-shadow:
+    0 10px 24px rgba(94, 58, 140, 0.1);
+
+  font-size: 0.92rem;
+
+  transition: 0.3s;
+}
+
+@media (max-width: 768px) {
+
+  .neuro h1 {
+    font-size: 1.6rem;
+  }
+
+  .neuro-texto {
+    font-size: 0.98rem;
+  }
+
+  .neuro-tags {
+    gap: 10px;
+  }
+
+}
+
+
+.locais {
+  background: rgb(169, 154, 223);
+}
+
+.locais-content {
+  text-align: center;
+}
+
+.locais-subtitulo {
+  max-width: 700px;
+  margin: 18px auto 35px;
+  line-height: 1.7;
+}
+
+/* cards pequenos */
+
+.local-cards {
+  display: flex;
+  justify-content: center;
+  align-self: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.local-card {
+  background: white;
+  color: var(--roxo-escuro);
+  padding: 14px 18px;
+  border-radius: 999px;
+  box-shadow: 0 8px 22px rgba(94, 58, 140, 0.12);
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 0.3s;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* estado ativo */
+
+.local-card.ativo {
+  border: 1px solid var(--roxo-claro);
+}
+
+/* endereço escondido */
+
+.endereco {
+  max-height: 0;
+  overflow: hidden;
+
+  font-size: 0.85rem;
+  line-height: 1.5;
+
+  opacity: 0;
+
+  transition:
+    max-height 0.4s ease,
+    opacity 0.4s ease;
+}
+
+/* quando abre */
+
+.local-card.ativo .endereco {
+  max-height: 120px;
+  opacity: 1;
+}
+
+/* online */
+
+.local-card.online {
+  background: linear-gradient(
+    135deg,
+    white,
+    var(--roxo-suave)
+  );
+}
+
+@media (max-width: 600px) {
+
+  .local-cards {
+    gap: 10px;
+  }
+
+  .local-card {
+    width: 100%;
+    border-radius: 22px;
+  }
+
+}
 
 
 
@@ -330,6 +515,8 @@ section {
   background:var(--roxo-escuro);
   color: white;
 }
+
+
 
 /* Responsividade */
 
